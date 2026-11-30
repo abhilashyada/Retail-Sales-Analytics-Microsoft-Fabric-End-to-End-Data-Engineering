@@ -365,6 +365,39 @@ To reproduce the implementation:
 - Expanded dimensional modeling
 - Additional dashboard measures and business KPIs
 
+## Project Documentation & Knowledge Transfer
+
+A comprehensive Knowledge Transfer (KT) document is available for
+understanding, reproducing, maintaining and supporting the complete
+end-to-end Microsoft Fabric implementation.
+
+### Documentation Resources
+
+| Resource | Description | Access |
+|---|---|---|
+| Knowledge Transfer Guide | Complete 13-page technical and functional project explanation | [Download Word Document](./documentation/Retail_Sales_Analytics_KT_Guide.docx) |
+| Documentation Overview | Document information and coverage | [View Documentation](./documentation/README.md) |
+| Solution Architecture | End-to-end data engineering architecture | [View Architecture](./images/fabric_architecture.png) |
+| Pipeline Execution | Successful automated ETL execution | [View Execution](./images/fabric_pipeline_execution.png) |
+| Power BI Dashboard | Final business analytics and reporting | [View Dashboard](./images/powerbi_dashboard.png) |
+
+### Knowledge Transfer Coverage
+
+- Business requirements and project objectives
+- End-to-end solution architecture
+- Source datasets and data flow
+- Bronze, Silver and Gold layer implementation
+- Incremental ingestion and Delta Lake MERGE
+- Data quality, validation and reconciliation
+- Pipeline orchestration and scheduling
+- Direct Lake semantic model and Power BI
+- Testing and validation scenarios
+- Monitoring, troubleshooting and recovery
+- Project reproduction and technical handover
+
+The documentation is intended to help new team members understand
+the project and support future enhancements and maintenance.
+
 ## Author
 
 **Abhilash Yada**
